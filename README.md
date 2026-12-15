@@ -1,8 +1,8 @@
 # La Vie Kitchen — Kitchen Perfumery Entry
 
 ![bounty](https://make.fun/badge/u-goldbars-kitchen-perfumery-an-inspired-by-la-vie-54d32b3b.svg)
-![rank](https://make.fun/badge/kongfuchongerhao/entry-kitchen-perfumery-20261215/rank.svg)
-![reward](https://make.fun/badge/kongfuchongerhao/entry-kitchen-perfumery-20261215/reward.svg)
+![rank](https://make.fun/badge/u-goldbars-kitchen-perfumery-an-inspired-by-la-vie-54d32b3b/kongfuchongerhao/entry-kitchen-perfumery-20261215/rank.svg)
+![reward](https://make.fun/badge/u-goldbars-kitchen-perfumery-an-inspired-by-la-vie-54d32b3b/kongfuchongerhao/entry-kitchen-perfumery-20261215/reward.svg)
 
 Bounty: https://make.fun/bounty/u-goldbars-kitchen-perfumery-an-inspired-by-la-vie-54d32b3b
 
