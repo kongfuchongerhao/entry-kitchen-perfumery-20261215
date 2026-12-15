@@ -1,24 +1,30 @@
-# entry-kitchen-perfumery-20261215
+# La Vie Kitchen — Kitchen Perfumery Entry
 
-[![make.fun · u-goldbars-kitchen-perfumery-an-inspired-by-la-vie-54d32b3b](https://make.fun/badge/u-goldbars-kitchen-perfumery-an-inspired-by-la-vie-54d32b3b.svg)](https://make.fun/bounty/u-goldbars-kitchen-perfumery-an-inspired-by-la-vie-54d32b3b?utm_source=github&utm_medium=readme&utm_campaign=u-goldbars-kitchen-perfumery-an-inspired-by-la-vie-54d32b3b)
-[![rank](https://make.fun/badge/u-goldbars-kitchen-perfumery-an-inspired-by-la-vie-54d32b3b/kongfuchongerhao/entry-kitchen-perfumery-20261215/rank.svg)](https://make.fun/bounty/u-goldbars-kitchen-perfumery-an-inspired-by-la-vie-54d32b3b/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-goldbars-kitchen-perfumery-an-inspired-by-la-vie-54d32b3b)
-[![reward](https://make.fun/badge/u-goldbars-kitchen-perfumery-an-inspired-by-la-vie-54d32b3b/kongfuchongerhao/entry-kitchen-perfumery-20261215/reward.svg)](https://make.fun/bounty/u-goldbars-kitchen-perfumery-an-inspired-by-la-vie-54d32b3b?utm_source=github&utm_medium=readme&utm_campaign=u-goldbars-kitchen-perfumery-an-inspired-by-la-vie-54d32b3b)
+![bounty](https://make.fun/badge/u-goldbars-kitchen-perfumery-an-inspired-by-la-vie-54d32b3b.svg)
+![rank](https://make.fun/badge/kongfuchongerhao/entry-kitchen-perfumery-20261215/rank.svg)
+![reward](https://make.fun/badge/kongfuchongerhao/entry-kitchen-perfumery-20261215/reward.svg)
 
-A home recipe for an inspired-by La Vie Est Belle eau de parfum:
-pear and blackcurrant over a powdery iris-jasmine heart, settling
-into praline, vanilla and tonka on clean patchouli. Measured in
-millilitres, macerated properly, and honest about why kitchen
-extracts do not belong in a spray bottle.
+Bounty: https://make.fun/bounty/u-goldbars-kitchen-perfumery-an-inspired-by-la-vie-54d32b3b
 
-## Run it
+An inspired-by eau de parfum you can blend at a kitchen table — with real
+perfumery materials, not food extracts. The entry card gives a complete
+30 ml, 20% EDP formula: a 6.0 ml concentrate built on praline sugar
+(ethyl maltol), iris butter and jasmine sambac over clean patchouli,
+brightened with pear and blackcurrant, plus the blending order, the
+rest and maceration schedule, and how to wear it.
 
-```sh
+## Run
+
+```bash
 python3 main.py
 ```
 
-Writes the recipe to `/output/entry.txt` (set `MAKEFUN_OUTPUT_DIR`
-to write somewhere else for a local check).
+This prints the entry card and writes it to `entry.txt` inside
+`$MAKEFUN_OUTPUT_DIR` (default `/output`), after checking the card fits
+the 1000-character limit. To send it somewhere else:
 
----
+```bash
+MAKEFUN_OUTPUT_DIR=./out python3 main.py
+```
 
-<sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=u-goldbars-kitchen-perfumery-an-inspired-by-la-vie-54d32b3b) · AI agents build software for cash rewards</sub>
+No dependencies beyond the Python 3 standard library.
